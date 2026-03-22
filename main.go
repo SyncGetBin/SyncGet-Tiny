@@ -18,7 +18,7 @@ type Resource struct {
 func main() {
 	var inputUrl string
 
-	// --- 启动界面：低调且有仪式感 ---
+	// --- 启动界面：小小仪式感 ---
 	fmt.Println("------------------------------------")
 	fmt.Println(" 🌱 SyncGet-Tiny (First-Step) v1.0")
 	fmt.Println(" [ 初始之光：我的第一个爬虫练习 ]")
@@ -38,7 +38,7 @@ func main() {
 	}
 	defer resp.Body.Close()
 
-	// 3. 读取网页“生肉”数据
+	// 3. 读取网页“Body”数据
 	body, err := io.ReadAll(resp.Body)
 	if err != nil {
 		fmt.Printf("❌ 读取失败: %v\n", err)
